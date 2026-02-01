@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-100 flex items-center justify-center h-screen">
+    <div class="bg-white p-8 rounded-lg shadow-md w-full max-w-sm" id="containerForm">
+        <div class="sm:mx-auto sm:w-full sm:max-w-sm">
+            <img src="./assests/image.png" alt="" class="mx-auto" width="100px" height="100px">
+            <h2 class="text-2xl font-bold mb-6 text-center">RestorApp</h2>
+            <p class="mt-2 text-center">Login to your account</p>
+        </div>
+        <form id="formLogin" >
+            <div class="mb-4">
+                <label for="nameUser" class="block text-gray-700">Full name</label>
+                <input type="text" id="nameUser" name="nameUser"
+                    class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="e.g. John Doe" required>
+            </div>
+            <div class="mb-6">
+                <label for="password" class="block text-gray-700">Email Address</label>
+                <input type="email" id="emailUser" name="password"
+                    class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                    placeholder="name@example" required>
+            </div>
+            <div class="mb-8">
+                <label for="password" class="block text-gray-700">Select rol</label>    
+                <select name="typeUser" id="typeUser"
+                    class="w-full px-3 py-2 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div>
+            <div class="sm:mx-auto sm:w-full sm:max-w-sm">
+                <button type="submit"
+                    class="w-full bg-green-500 text-white py-2 rounded-lg hover:bg-green-600">Login</button>
+                    <p class="mt-2 text-center"><a href="" class="" id="createUser">Don't have a acount? <b>Sing up</b></a></p> 
+            </div>
+        </form>
+    </div>
+    <script type="module" src="./js/main.js"></script>
+</body>
+</html>

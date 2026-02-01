@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+    <nav class="800 p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <a href="#" class=" text-lg ">RestorApp</a>
+            <div class="hidden md:flex space-x-4">
+                <a href="#" class=" hover:text-green">Menu</a>
+                <a href="./profile.html" class=" hover:text-black">My orders</a>
+                <a href="./profile.html" class=" hover:text-black">Profile</a>
+                
+
+            </div>
+            <div class="md:hidden">
+                <button class="text-gray-300 hover:text-white focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"
+                        xmlns="http://www.w3.org/2000/svg">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M4 6h16M4 12h16m-7 6h7"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+    <main class="min-h-screen p-6">
+        <div class="flex flex-col lg:flex-row gap-6">
+            <section class="w-3/4 bg-white rounded-lg shadow p-6">
+                <div class="max-w-screen-xl mx-auto p-5 sm:p-10 md:p-16">
+
+                    <div class="border-b mb-5 flex justify-between text-sm">
+                        <div class="text-indigo-600 flex items-center pb-2 pr-2 border-b-2 border-indigo-600 uppercase">
+
+                            <a href="#" class="font-semibold inline-block">Menu</a>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10" id="containerMenu">
+                    </div>
+                </div>
+            </section>
+
+            <section class="w-1/4 bg-white rounded-lg shadow p-6">
+                <div class="max-w-sm bg-white rounded-2xl shadow-lg p-5">
+                    <!-- Header -->
+                    <div class="flex justify-between items-center mb-4">
+                        <div class="flex items-center gap-2">
+                            <h2 class="text-lg font-bold">Your Order</h2>
+                            <span class="bg-green-500 text-white text-xs font-semibold px-2 py-0.5 rounded-full"
+                                id="numberShopCar">
+                                0
+                            </span>
+                        </div>
+                        <button class="text-sm text-green-600 hover:underline" id="clear">
+                            Clear all
+                        </button>
+                    </div>
+
+                    <!-- Item -->
+                    <div id="containerShopCar">
+                        
+                    </div>
+
+
+
+                    <!-- Summary -->
+                    <div class="border-t pt-4 text-sm space-y-2">
+                        <div class="flex justify-between font-bold text-base">
+                            <span>Total</span>
+                            <span class="text-green-500" id="totalShopCar">$0</span>
+                        </div>
+                    </div>
+
+
+                    <button
+                        id="confirmOrder"
+                        class="mt-5 w-full bg-green-500 hover:bg-green-600 text-white font-semibold py-3 rounded-xl flex items-center justify-center gap-2">
+                        
+                        Confirm Order →
+                    </button>
+
+                </div>
+            </section>
+        </div>
+    </main>
+    <script type="module" src="../../js/main.js"></script>
+</body>
+
+</html>

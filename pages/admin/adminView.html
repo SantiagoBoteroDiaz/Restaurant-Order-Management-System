@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>RestorApp Dashboard</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-gray-50 min-h-screen">
+
+    <!-- HEADER -->
+    <header class="flex items-center justify-between px-8 py-4 bg-white shadow-sm">
+        <h1 class="text-xl font-bold text-green-600">🍴 AdminPanelRestorApp</h1>
+        <div>
+            <button class="bg-green-100 text-green-700 px-4 py-2 rounded-lg text-sm font-semibold" id="logOut">
+                Log Out
+            </button>
+        </div>
+
+    </header>
+    <div class="bg-gray-50 p-6">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+            <!-- TOTAL ORDERS -->
+            <div class="bg-white rounded-xl p-5 flex items-center justify-between shadow-sm ">
+                <div>
+                    <p class="text-gray-500 text-sm font-medium">Total Orders</p>
+                    <h2 class="text-2xl font-bold text-gray-800 mt-1" id="totalOrdersViewAdmin">0</h2>
+                </div>
+                <div class="bg-green-100 p-3 rounded-lg">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 text-green-600" fill="none"
+                        viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M3 7h18M3 12h18M3 17h18" />
+                    </svg>
+                </div>
+            </div>
+
+            <!-- PENDING ORDERS -->
+            <div class="bg-white rounded-xl p-5 flex items-center justify-between shadow-sm ">
+                <div>
+                    <p class="text-gray-500 text-sm font-medium">Pending Orders</p>
+                    <h2 class="text-2xl font-bold text-gray-800 mt-1" id="pendingOrders">15</h2>
+                </div>
+                <div class="bg-yellow-100 p-3 rounded-lg">
+                    <h2>🕐</h2>
+                </div>
+            </div>
+
+            <!-- TODAY'S REVENUE -->
+            <div class="bg-white rounded-xl p-5 flex items-center justify-between shadow-sm ">
+                <div>
+                    <p class="text-gray-500 text-sm font-medium">Today's Revenue</p>
+                    <h2 class="text-2xl font-bold text-gray-800 mt-1" id="total">$0</h2>
+                </div>
+                <div class="bg-green-100 p-3 rounded-lg">
+                    <h2>💲</h2>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- MAIN -->
+    <main class="px-8 py-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+        <!-- RECENT ORDERS -->
+        <section class="lg:col-span-2">
+
+            <div class="bg-white rounded-xl shadow divide-y" id="containerAdminOrders">
+
+            </div>
+        </section>
+
+        <!-- ACCOUNT DETAILS -->
+        <aside class="bg-white rounded-xl shadow p-6" id="containerOrder">
+            <!-- <div class="flex flex-col items-center text-center">
+                <img src="../../assests/OIP (4).webp" class="w-20 h-20 rounded-full mb-3" />
+                <h3 class="font-semibold" id="nameUser"></h3>
+                <p class="text-sm text-gray-500" id="emailUser"></p>
+                <span class="mt-2 bg-green-100 text-green-700 text-xs px-3 py-1 rounded-full">
+                    Customer
+                </span>
+            </div>
+
+            
+            <div class="grid  gap-4 mt-6">
+                <div class="bg-gray-50 p-4 rounded-lg text-center">
+                    <p class="text-sm text-gray-500">Total orders</p>
+                    <p class="text-xl font-bold" id="totalOrdersView">0</p>
+                </div>
+            </div>
+
+           
+            <div class="mt-6 space-y-3 text-sm">
+                <button class="w-full flex justify-between items-center px-4 py-2 rounded-lg hover:bg-gray-100">
+                    Payment Methods →
+                </button>
+                <button class="w-full flex justify-between items-center px-4 py-2 rounded-lg hover:bg-gray-100">
+                    Saved Addresses →
+                </button>
+                <button class="w-full flex justify-between items-center px-4 py-2 rounded-lg hover:bg-gray-100">
+                    Preferences →
+                </button>
+            </div> -->
+        </aside>
+
+    </main>
+    <script type="module" src="../../js/main.js"></script>
+</body>
+
+</html>

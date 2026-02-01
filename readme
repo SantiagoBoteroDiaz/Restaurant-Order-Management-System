@@ -1,0 +1,129 @@
+Restaurant Order Management System
+
+Performance Test Simulation
+
+Project Overview
+
+This project is a web-based restaurant order management system developed as a frontend application using a simulated API with JSON Server.
+
+It replicates a real-world ordering workflow where:
+
+Users can register, log in, and place orders.
+
+Administrators can manage products and supervise orders.
+
+The UI and layout are fully defined in Figma and must be followed exactly.
+
+Project Scope
+Included
+
+Simulated authentication
+
+Role-based access control (user / admin)
+
+Fake API consumption with JSON Server
+
+Order management
+
+Admin dashboard with basic metrics
+
+Session persistence
+
+View separation by role
+
+Not Included
+
+Real backend
+
+Payment system
+
+Production deployment (local only)
+
+System Roles
+Role	Description
+User	Customer who places orders
+Admin	Manages products and supervises orders
+
+Business rule: Users cannot access admin views, and admins do not access user views.
+
+Technologies Used
+
+HTML5
+
+CSS3
+
+Tailwind CSS
+
+JavaScript (Vanilla)
+
+JSON Server
+
+SessionStorage
+
+User Module
+
+User registration (role assigned manual)
+
+Login with credential validation
+
+Product menu and order creation
+
+Orders created with initial status pending
+
+Users can view only their own orders
+
+Logout
+
+Order statuses:
+
+pending
+
+On the way
+
+complete
+
+Admin Module
+
+Login with role detection
+
+Access to admin dashboard
+
+View metrics: total orders, pending orders, daily revenue
+
+Manage order status
+
+Security and Logic Rules
+
+Protected routes based on session and role
+
+Redirect to login if no active session
+
+Users can only access their own data
+
+Admins have access to all orders
+
+UI Design
+
+Responsive layout
+
+Required views:
+
+Login
+
+User menu
+
+User orders
+
+Admin dashboard
+
+Project Execution (Local)
+
+Install dependencies:
+
+npm install json-server
+
+Start the fake API:
+
+json-server --watch ./db/db.json 
+
+Open the project with Live Server or a local server.

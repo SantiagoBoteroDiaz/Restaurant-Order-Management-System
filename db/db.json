@@ -1,0 +1,172 @@
+{
+  "usuarios": [
+    {
+      "id": "143d",
+      "nombre": "admin",
+      "email": "admin@gmail.com",
+      "typeUser": "admin",
+      "orders": [],
+      "shopCar": []
+    },
+    {
+      "id": "ffcc",
+      "nombre": "admin",
+      "email": "admin@gmail.com",
+      "typeUser": "admin",
+      "orders": [],
+      "shopCar": []
+    },
+    {
+      "id": "723c",
+      "nombre": "santiago",
+      "email": "santiago@gmail.com",
+      "typeUser": "user",
+      "orders": [],
+      "shopCar": []
+    },
+    {
+      "id": "8255",
+      "nombre": "Pablo",
+      "email": "pablo@gmail.com",
+      "typeUser": "user",
+      "orders": [],
+      "shopCar": []
+    },
+    {
+      "id": "3081",
+      "nombre": "comprobacion ",
+      "email": "comprueba@gmail.com",
+      "typeUser": "user",
+      "orders": []
+    },
+    {
+      "id": "b550",
+      "nombre": "camilo",
+      "email": "camilo@gmail.com",
+      "typeUser": "user",
+      "orders": [],
+      "shopCar": []
+    }
+  ],
+  "menu": [
+    {
+      "id": "1",
+      "name": "hamburger",
+      "description": "Premium beef patty with cheddar cheese",
+      "img": "../../assests/descarga.webp",
+      "type": "hamburger",
+      "price": 20000
+    },
+    {
+      "id": "2",
+      "name": "hamburger",
+      "description": "Premium beef patty with cheese",
+      "img": "../../assests/OIP.jpg",
+      "type": "hamburger",
+      "price": 45000
+    },
+    {
+      "id": "3",
+      "name": "Golden fries",
+      "description": "Freach cut potatoes fried to perfection with sea salt",
+      "img": "../../assests/OIP.webp",
+      "type": "French fries",
+      "price": 8000
+    },
+    {
+      "id": "4",
+      "name": "cola zero",
+      "description": "Chilled zero sugar cola whit ice and slice of lemon",
+      "img": "../../assests/OIP (1).webp",
+      "type": "Drinks",
+      "price": 1800
+    },
+    {
+      "id": "5",
+      "name": "Donut box",
+      "description": "Assorted glazed and frosted donuts",
+      "img": "../../assests/OIP (2).webp",
+      "type": "Donuts",
+      "price": 5000
+    },
+    {
+      "id": "6",
+      "name": "Pizza",
+      "description": "Premium pizza with peperoni",
+      "img": "../../assests/OIP (3).webp",
+      "type": "Pizza",
+      "price": 25000
+    }
+  ],
+  "orders": [
+    {
+      "id": "2978",
+      "name": "santiago",
+      "state": "complete",
+      "Price": 25000,
+      "order": [
+        {
+          "id": "6",
+          "name": "Pizza",
+          "description": "Premium pizza with peperoni",
+          "img": "../../assests/OIP (3).webp",
+          "type": "Pizza",
+          "price": 25000,
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "id": "7b45",
+      "name": "santiago",
+      "state": "complete",
+      "Price": 53000,
+      "order": [
+        {
+          "id": "3",
+          "name": "Golden fries",
+          "description": "Freach cut potatoes fried to perfection with sea salt",
+          "img": "../../assests/OIP.webp",
+          "type": "French fries",
+          "price": 8000,
+          "cantidad": 1
+        },
+        {
+          "id": "2",
+          "name": "hamburger",
+          "description": "Premium beef patty with cheese",
+          "img": "../../assests/OIP.jpg",
+          "type": "hamburger",
+          "price": 45000,
+          "cantidad": 1
+        }
+      ]
+    },
+    {
+      "id": "f42b",
+      "name": "camilo",
+      "state": "complete",
+      "Price": 53000,
+      "order": [
+        {
+          "id": "3",
+          "name": "Golden fries",
+          "description": "Freach cut potatoes fried to perfection with sea salt",
+          "img": "../../assests/OIP.webp",
+          "type": "French fries",
+          "price": 8000,
+          "cantidad": 1
+        },
+        {
+          "id": "2",
+          "name": "hamburger",
+          "description": "Premium beef patty with cheese",
+          "img": "../../assests/OIP.jpg",
+          "type": "hamburger",
+          "price": 45000,
+          "cantidad": 1
+        }
+      ]
+    }
+  ]
+}
